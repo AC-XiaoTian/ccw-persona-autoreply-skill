@@ -10,6 +10,7 @@ description: 在 CCW（共创世界，ccw.site）给某个账号搭建「有人�
 
 > **在线地址（GitHub）**：https://github.com/AC-XiaoTian/ccw-persona-autoreply-skill
 > **单文件全量版（推荐，一个链接抓完全部内容）**：https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md
+> **国内网络打不开 raw.githubusercontent.com 时的镜像（原样 GET 就是纯文本）**：https://gh-proxy.com/https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md （同理 `https://gh-proxy.com/` + 下面任意 raw 链接都可用）
 > 如果你只读到了 SKILL.md 这一个文件，先按这份清单把缺的抓下来再开工（raw 链接直接 GET 就是纯文本）：
 > - 人设写法：https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/references/persona-writing.md
 > - 部署手册：https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/references/deploy-cloudflare.md
@@ -39,7 +40,7 @@ description: 在 CCW（共创世界，ccw.site）给某个账号搭建「有人�
 
 1. 角色叫什么名字？日常怎么自称（比如“本喵”“我”）？
 2. 身份设定：年龄 / 身高 / 生日 / 身份职业（没有就说“你帮我定”）。
-3. 性格：表面上什么样？熟了之后什么样？心里最深处是什么样？
+3. 性格：表面上什么样？熟了之后什么样？心里最深处什么样？
 4. 爱好、习惯、口头禅、怕的东西、小癖好或萌点？
 5. 说话方式：句子长短、常用语气词、会不会用叠词 / 表情包 / 句尾标签、能不能开玩笑、会不会讲故事？
 6. 主人是谁：CCW 昵称 + 主页链接（或 24 位 oid）；角色怎么称呼他？“主人”这个词对别人能不能用？
