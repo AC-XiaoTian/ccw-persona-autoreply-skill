@@ -17,20 +17,32 @@ ccw-persona-autoreply https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-
 https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md
 ```
 
+**方式三：国内网络（raw 打不开时用这个）**
+
+```text
+ccw-persona-autoreply https://gcore.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/ccw-persona-autoreply.md
+```
+
 AI 读完会按顺序执行：**问人设（名字、性格、爱好…）→ 引导登录 GitHub → 获取 CCW token → 部署到 Cloudflare Worker → 能自动回复后询问是否加额外功能（定时打招呼 / 分享作品 / 分享主页）**。
 
 ## 链接一览
 
 | 用途 | 网址 |
 |---|---|
-| **单文件全量版（推荐发这个，一个链接包含全部）** | https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md |
-| 单文件全量版 · 国内镜像（jsDelivr） | https://cdn.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/ccw-persona-autoreply.md |
+| **单文件全量版（海外网络 / 能访问 raw 的 AI 用这个）** | https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md |
+| **单文件全量版 · 国内直连镜像（实测 200，国内网络首选）** | https://gcore.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/ccw-persona-autoreply.md |
+| 单文件全量版 · 国内直连镜像 2 | https://testingcf.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/ccw-persona-autoreply.md |
+| 单文件全量版 · 国内代理镜像 3 | https://gh-proxy.com/https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md |
 | 仓库主页 | https://github.com/AC-XiaoTian/ccw-persona-autoreply-skill |
 | Skill 主文件（SKILL.md） | https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/SKILL.md |
+| Skill 主文件 · 国内镜像 | https://gcore.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/SKILL.md |
 | Worker 模板 | https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/assets/ccw-worker-template.js |
+| Worker 模板 · 国内镜像 | https://gcore.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/assets/ccw-worker-template.js |
 
-> 给 AI 读请用 `raw.githubusercontent.com` 或 `cdn.jsdelivr.net` 链接（直接返回纯文本）。
-> `github.com/.../blob/...` 是网页版（带很多 HTML），有些模型也能读，但不如 raw 稳。
+> 给 AI 读请用 `raw.githubusercontent.com` 或 jsDelivr 链接（直接返回纯文本）。
+> **国内网络直连 `raw.githubusercontent.com` 会被重置（curl 35 / SSL 报错），这不是仓库问题**：换成上面 `gcore.jsdelivr.net` 或 `testingcf.jsdelivr.net` 镜像即可（同一条路径换个前缀）。
+> `fastly.jsdelivr.net` 会 301 跳到 raw，国内同样打不开，别用；`cdn.jsdelivr.net` 在国内部分网络也会被重置。
+> 如果 AI 本身不带联网抓取（例如未开联网的网页版对话），任何链接都读不了 —— 直接把桌面上的单文件版 `.md` 上传/粘贴给它即可。
 
 ## 仓库文件
 
