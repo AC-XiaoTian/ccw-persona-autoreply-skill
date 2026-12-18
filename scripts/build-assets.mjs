@@ -17,6 +17,11 @@ function assembleWorker() {
     .filter((f) => /^part-\d+\.js$/.test(f))
     .sort();
   if (!parts.length) return false;
+  const EXPECTED_PARTS = 6;
+  if (parts.length < EXPECTED_PARTS) {
+    console.log('parts incomplete: ' + parts.length + '/' + EXPECTED_PARTS + ', waiting for the rest');
+    return false;
+  }
   const text = parts.map((f) => fs.readFileSync(path.join(partsDir, f), 'utf8').replace(/\r\n/g, '\n')).join('');
   fs.writeFileSync(outFile, text, 'utf8');
   fs.rmSync(partsDir, { recursive: true, force: true });
