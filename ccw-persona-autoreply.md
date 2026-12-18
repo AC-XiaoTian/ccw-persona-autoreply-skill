@@ -20,7 +20,11 @@ description: 在 CCW（共创世界，ccw.site）给某个账号搭建「有人�
 
 > **在线地址（GitHub）**：https://github.com/AC-XiaoTian/ccw-persona-autoreply-skill
 > **单文件全量版（推荐，一个链接抓完全部内容）**：https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md
-> **国内网络打不开 raw.githubusercontent.com 时的镜像（原样 GET 就是纯文本）**：https://gh-proxy.com/https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md （同理 `https://gh-proxy.com/` + 下面任意 raw 链接都可用）
+> **国内网络打不开 raw.githubusercontent.com 时的镜像（实测 200，原样 GET 就是纯文本，三选一）**：
+> - https://gcore.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/ccw-persona-autoreply.md
+> - https://testingcf.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/ccw-persona-autoreply.md
+> - https://gh-proxy.com/https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/ccw-persona-autoreply.md
+> 其它单文件同理：`https://gcore.jsdelivr.net/gh/AC-XiaoTian/ccw-persona-autoreply-skill@main/<路径>`（如 `references/persona-writing.md`、`assets/ccw-worker-template.js`）
 > 如果你只读到了 SKILL.md 这一个文件，先按这份清单把缺的抓下来再开工（raw 链接直接 GET 就是纯文本）：
 > - 人设写法：https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/references/persona-writing.md
 > - 部署手册：https://raw.githubusercontent.com/AC-XiaoTian/ccw-persona-autoreply-skill/main/references/deploy-cloudflare.md
